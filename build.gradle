@@ -146,7 +146,7 @@ repositories {
 }
 
 ext {
-  log4JVersion = "2.24.3"
+  log4JVersion = "2.25.2"
   logbackVersion = "1.5.18"
 }
 
